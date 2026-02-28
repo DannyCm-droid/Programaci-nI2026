@@ -1,0 +1,45 @@
+1. ¿Qué es Git?
+
+Git es un sistema de control de versiones distribuido que permite registrar y controlar los cambios realizados en archivos, especialmente en proyectos de programación.
+Fue creado por Linus Torvalds en 2005.
+Sirve para:
+Llevar historial de cambios.
+Trabajar en equipo sin perder información.
+Recuperar versiones anteriores del proyecto.
+Trabajar en distintas versiones del mismo proyecto.
+
+2. ¿Cuáles son los comandos más importantes y para qué sirven?
+Estos son los comandos básicos más utilizados:
+git init → Inicializa un repositorio nuevo.
+git clone → Copia un repositorio existente.
+git add → Agrega archivos al área de preparación (staging).
+git commit → Guarda los cambios en el historial.
+git status → Muestra el estado actual del repositorio.
+git log → Muestra el historial de commits.
+git branch → Crea o lista ramas.
+git checkout → Cambia de rama.
+git merge → Une ramas.
+git pull → Descarga y actualiza cambios desde un repositorio remoto.
+git push → Sube los cambios al repositorio remoto.
+
+3. ¿Cuál es la diferencia entre Git y GitHub.
+Git es el programa que instalas en tu computadora para controlar versiones.
+GitHub es una plataforma en línea que permite almacenar repositorios Git en la nube y colaborar con otras personas.
+En resumen:
+Git = herramienta.
+GitHub = servicio en la nube que usa Git.
+
+4. Enumere los comandos para subir cambios a un repositorio
+Los pasos básicos son:
+git add . → Agrega todos los cambios.
+git commit -m "Mensaje del cambio" → Guarda los cambios.
+git push origin main → Sube los cambios al repositorio remoto.
+(Nota: "main" puede cambiar según el nombre de la rama.)
+
+5. ¿Qué es una branch?
+Una branch (rama) es una línea de desarrollo independiente dentro de un mismo proyecto.
+Permite:
+Trabajar en nuevas funciones sin afectar el código principal.
+Probar cambios sin dañar la versión estable.
+Trabajar en equipo en diferentes partes del proyecto.
+La rama principal normalmente se llama main o master.
